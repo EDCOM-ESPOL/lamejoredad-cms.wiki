@@ -1,1 +1,1 @@
-Bienvenidos a la wiki del proyecto La Meejor Edad
+Bienvenidos a la wiki del proyecto La Mejor Edad
