@@ -10,3 +10,5 @@ La aplicación está desarrollada con:
 * PHP 5.5.9
 * Javascript
 
+### Base de datos
+* MySQL 5.5.53
