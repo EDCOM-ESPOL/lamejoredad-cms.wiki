@@ -1,4 +1,4 @@
-## Introducción
+## La Mejor Edad
 
 La Mejor Edad es un proyecto social, orientado a la integración activa del adulto mayor a la sociedad. El objetivo es mejorar su calidad de vida a través de la participación en eventos y actividades planificados.
 
